@@ -45,8 +45,8 @@
 #define APP_COPY_AUV3 0
 #define APP_SIGNAL_VECTOR_SIZE 64
 
-#define LINTSEC_FN "Lintsec.ttf"
-#define BLACKOPS_FN "BlackOpsOne-Regular.ttf"
+#define LINTSEC_FN "../FMR_Library/fonts/Lintsec.ttf"
+#define BLACKOPS_FN "../FMR_Library/fonts/BlackOpsOne-Regular.ttf"
 
 #define KNOB_FN "../FMR_Library/img/MetalicKnobBlue.png"
 #define BACKGROUND_FN "../FMR_Library/img/new_preamp_800_v6.png"

@@ -234,8 +234,8 @@ END
 // Generated from the TEXTINCLUDE 3 resource.
 //
 #include "..\config.h"
-LINTSEC_FN TTF "fonts/Lintsec.ttf"
-BLACKOPS_FN TTF "fonts/BlackOpsOne-Regular.ttf"
+LINTSEC_FN TTF "../FMR_Library/fonts/Lintsec.ttf"
+BLACKOPS_FN TTF "../FMR_Library/fonts/BlackOpsOne-Regular.ttf"
 
 KNOB_FN PNG KNOB_FN
 BACKGROUND_FN PNG BACKGROUND_FN
