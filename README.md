@@ -36,6 +36,15 @@ Distributed as a free **Windows and macOS VST3** plugin by [FMR Labs](https://gi
 > [!IMPORTANT]
 > This plugin models **the preamp section only**. For a realistic guitar tone, place a **cabinet simulator / Impulse Response (IR) loader** right after Neural Preamp in your signal chain. Without it, the sound will be very harsh and fizzy, like plugging a hardware preamp straight into a mixing desk with no speaker cabinet.
 
+## How it works
+
+| Block | Principle |
+|---|---|
+| **GRU neural network** | Each model is a small recurrent network (a GRU with 16 hidden units). It receives the input signal and the gain or drive setting, and outputs the processed signal sample by sample, so the response follows the knob instead of being a fixed snapshot. |
+| **Training on circuits** | Networks are trained on simulations of the original circuits, over many input levels and control settings, at 48 kHz. |
+| **Tone controls** | Each tone stack is measured as more than a thousand impulse responses, one per Bass, Middle and Treble combination. Every response is compared to the noon setting and reduced to a compact filter (a short cascade of biquads), then stored in a table sized for the best balance of precision and memory. At run time the plugin interpolates between table entries, so the knobs move the filter smoothly at a very low CPU cost. |
+| **Light and real time** | A small network means low CPU use. The engine runs at 48 kHz, with automatic resampling for other host sample rates. |
+
 ## Signal chain
 
 ```
