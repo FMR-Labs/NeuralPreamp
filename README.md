@@ -2,6 +2,10 @@
 
 **39 Amplifier Voices. One Plugin.**
 
+<p align="center">
+  <img alt="Neural Preamp" title="Neural Preamp" src="docs/preview.png">
+</p>
+
 From cleans to crushing high gain, Neural Preamp brings together 39 carefully crafted guitar preamp channels inspired by iconic tube amplifiers.
 
 Powered by dedicated neural models, each channel captures the distinctive tonal character and dynamic response of its original amplifier.
@@ -12,22 +16,12 @@ But great tone is more than just gain and saturation. Using impulse response cap
 
 **Explore. Craft. Find. Enjoy your own sound!**
 
-Distributed as a free **Windows VST3** plugin by [FMR Labs](https://github.com/FMR-Labs). Built using **iPlug2**.
+---
+
 Distributed as a free **Windows and macOS VST3** plugin by [FMR Labs](https://github.com/FMR-Labs). Built using **iPlug2**.
 
 > [!WARNING]
 > The **macOS build is untested**: it has only been compiled (GitHub Actions), never run on a real Mac or in a DAW. It is a **universal build (Apple Silicon and Intel), macOS 13 or later**, and neither architecture has been run yet. **Beta testers wanted**: if you have a Mac, please report your results (macOS version, Mac type Intel or Apple Silicon, DAW) by opening an issue or writing to FMRLabsVST@gmail.com.
-
-<p align="center">
-  <img alt="Neural Preamp" title="Neural Preamp" src="docs/preview.png">
-</p>
-
-> **Note:** FMR Labs is an independent personal project and is not affiliated with FMR Audio.
-
-> [!IMPORTANT]
-> This plugin models **the preamp section only**. For a realistic guitar tone, place a **cabinet simulator / Impulse Response (IR) loader** right after Neural Preamp in your signal chain. Without it, the sound will be very harsh and fizzy, like plugging a hardware preamp straight into a mixing desk with no speaker cabinet.
-
----
 
 ## Features
 
@@ -38,6 +32,9 @@ Distributed as a free **Windows and macOS VST3** plugin by [FMR Labs](https://gi
 * Click-free amp switching (short mute fade)
 * Runs at any host sample rate: the engine works at 48 kHz, with automatic resampling when the host runs at another rate. The resampler latency is reported to the host.
 * Lightweight: small recurrent neural network per model, no allocation or lock on the audio thread
+
+> [!IMPORTANT]
+> This plugin models **the preamp section only**. For a realistic guitar tone, place a **cabinet simulator / Impulse Response (IR) loader** right after Neural Preamp in your signal chain. Without it, the sound will be very harsh and fizzy, like plugging a hardware preamp straight into a mixing desk with no speaker cabinet.
 
 ## Signal chain
 
@@ -80,8 +77,6 @@ Input LED thresholds are relative to a 4.5 full scale.
 
 *All amplifier and brand names are trademarks of their respective owners. They are used for identification purposes only; FMR Labs is not affiliated with, endorsed or sponsored by any of them.*
 
----
-
 ## Installation
 
 > Binaries will be published on the **[Releases](../../releases)** page. Until then, there is nothing to download.
@@ -99,8 +94,6 @@ Download the latest `.zip` for your system from the **[Releases](../../releases)
 3. Rescan plugins in your DAW.
 
 The macOS plugin is not code-signed or notarized, so Gatekeeper may block it. If it does, remove the quarantine flag: `xattr -dr com.apple.quarantine /Library/Audio/Plug-Ins/VST3/NeuralPreamp.vst3`
-
----
 
 ## About this repository (source code notice)
 
@@ -128,11 +121,11 @@ cmake -B build -DIPLUG2_DIR=<path to iPlug2>
 cmake --build build --config Release
 ```
 
----
-
 ## License
 
 * **Source code in this repository** (iPlug2 UI and wrapper): [MIT License](LICENSE). The MIT license covers the code only. Fonts and images are not part of this repository and keep their own terms, see [THIRD_PARTY.md](THIRD_PARTY.md).
 * **Compiled binaries (`.vst3`)**: **Freeware**. Free to use in both personal and commercial music productions. You may redistribute the original, unmodified archive, free of charge. Reverse engineering, decompiling, reselling, or redistributing modified binaries is prohibited.
 
 *VST is a trademark of Steinberg Media Technologies GmbH.*
+
+> **Note:** FMR Labs is an independent personal project and is not affiliated with FMR Audio.
