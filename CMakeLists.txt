@@ -25,7 +25,7 @@ find_package(iPlug2 REQUIRED)
 # To include AUv3: FORMATS ALL_AUV3
 # To select specific formats: FORMATS APP VST3 AU
 iplug_add_plugin(${PROJECT_NAME}
-  FORMATS VST3
+  FORMATS VST3 CLAP
   SOURCES
     NeuralPreamp.cpp
     NeuralPreamp.h
@@ -37,9 +37,10 @@ iplug_add_plugin(${PROJECT_NAME}
 )
 
 # Force C++20 for the VST3 target
-set_property(TARGET NeuralPreamp-vst3 PROPERTY CXX_STANDARD 20)
-set_property(TARGET NeuralPreamp-vst3 PROPERTY CXX_STANDARD_REQUIRED ON)
-
-target_sources(NeuralPreamp-vst3 PRIVATE
+foreach(fmt vst3 clap)
+  set_property(TARGET NeuralPreamp-${fmt} PROPERTY CXX_STANDARD 20)
+  set_property(TARGET NeuralPreamp-${fmt} PROPERTY CXX_STANDARD_REQUIRED ON)
+  target_sources(NeuralPreamp-${fmt} PRIVATE
     "${CMAKE_CURRENT_SOURCE_DIR}/resources/main.rc"
-)
+  )
+endforeach()

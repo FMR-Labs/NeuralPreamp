@@ -39,6 +39,11 @@
 
 #define VST3_SUBCATEGORY "Fx|Distortion"
 
+#define CLAP_MANUAL_URL "https://github.com/FMR-Labs/NeuralPreamp"
+#define CLAP_SUPPORT_URL "https://github.com/FMR-Labs/NeuralPreamp"
+#define CLAP_DESCRIPTION "Neural modeling of 39 guitar preamp channels"
+#define CLAP_FEATURES "audio-effect", "distortion", "mono", "stereo", "equalizer"
+
 #define APP_NUM_CHANNELS 2
 #define APP_N_VECTOR_WAIT 0
 #define APP_MULT 1
