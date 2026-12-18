@@ -104,7 +104,7 @@ This repository contains the **iPlug2 wrapper and UI** of Neural Preamp: plugin 
 |---|---|
 | `NeuralPreamp.h / .cpp` | Plugin class, parameters, UI, audio callback |
 | `config.h` | iPlug2 plugin configuration (IDs, channels, UI size, resources) |
-| `CMakeLists.txt` | iPlug2 CMake project (VST3 target) |
+| `CMakeLists.txt` | iPlug2 CMake project (VST3, CLAP and AU targets) |
 | `resources/` | Windows resources (`main.rc`, `resource.h`); fonts and images are not included |
 
 ### Building the wrapper structure (reference only)
@@ -119,7 +119,7 @@ cmake --build build --config Release
 ## License
 
 * **Source code in this repository** (iPlug2 UI and wrapper): [MIT License](LICENSE). The MIT license covers the code only. Fonts and images are not part of this repository and keep their own terms, see [THIRD_PARTY.md](THIRD_PARTY.md).
-* **Compiled binaries (`.vst3`)**: **Freeware**. Free to use in both personal and commercial music productions. You may redistribute the original, unmodified archive, free of charge. Reverse engineering, decompiling, reselling, or redistributing modified binaries is prohibited.
+* **Compiled binaries (`.vst3`, `.clap`, `.component`)**: **Freeware**. Free to use in both personal and commercial music productions. You may redistribute the original, unmodified archive, free of charge. Reverse engineering, decompiling, reselling, or redistributing modified binaries is prohibited.
 
 *VST is a trademark of Steinberg Media Technologies GmbH.*
 
