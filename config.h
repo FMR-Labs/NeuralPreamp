@@ -1,12 +1,12 @@
 #define PLUG_NAME "Neural Preamp"
 #define PLUG_MFR "FMR-Labs"
-#define PLUG_VERSION_HEX 0x00010000
-#define PLUG_VERSION_STR "1.0.0"
+#define PLUG_VERSION_HEX 0x00010001
+#define PLUG_VERSION_STR "1.0.1"
 #define PLUG_UNIQUE_ID 'NlPr'
 #define PLUG_MFR_ID 'FMRL'
 #define PLUG_URL_STR "https://github.com/FMR-Labs"
 #define PLUG_EMAIL_STR "FMRLabsVST@gmail.com"
-#define PLUG_COPYRIGHT_STR "Copyright 2026 FMR"
+#define PLUG_COPYRIGHT_STR "Copyright 2026 FMR Labs"
 #define PLUG_CLASS_NAME NeuralPreamp
 
 #define BUNDLE_NAME "Neural Preamp"

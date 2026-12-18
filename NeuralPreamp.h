@@ -22,7 +22,6 @@ enum EParams
 enum EControlTags
 {
 	kCtrlInputLED = 100,
-	//kCtrlOutputLED,
 	kCtrlNeurone
 };
 
@@ -49,7 +48,6 @@ private:
   std::unique_ptr<FMR_RateAdapter<sample>> mRate;
   
   std::atomic<float> mInputPeak{ 0.0f };
-  //std::atomic<float> mOutputPeak{ 0.0f };
   std::atomic<float> mOutputPeakColor{ 0.0f };
 
   FilterFloat_t filterPreGain, filterVolume, filterMaster;

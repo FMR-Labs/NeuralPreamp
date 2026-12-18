@@ -18,7 +18,7 @@ But great tone is more than just gain and saturation. Using impulse response cap
 
 ---
 
-Distributed as a free **Windows and macOS VST3** plugin by [FMR Labs](https://github.com/FMR-Labs). Built using **iPlug2**.
+Distributed as a free **Windows VST3 & CLAP and macOS VST3, CLAP & AU** plugin by [FMR Labs](https://github.com/FMR-Labs). Built using **iPlug2**.
 
 > [!WARNING]
 > The **macOS build is untested**: it has only been compiled (GitHub Actions), never run on a real Mac or in a DAW. It is a **universal build (Apple Silicon and Intel), macOS 13 or later**, and neither architecture has been run yet. **Beta testers wanted**: if you have a Mac, please report your results (macOS version, Mac type Intel or Apple Silicon, DAW) by opening an issue or writing to FMRLabsVST@gmail.com.
@@ -86,23 +86,9 @@ Input LED thresholds are relative to a 4.5 full scale.
 
 *All amplifier and brand names are trademarks of their respective owners. They are used for identification purposes only; FMR Labs is not affiliated with, endorsed or sponsored by any of them.*
 
-## Installation
+## Download
 
-> Binaries will be published on the **[Releases](../../releases)** page. Until then, there is nothing to download.
-
-Download the latest `.zip` for your system from the **[Releases](../../releases)** page. It contains the plugin, a `README_FMR_NeuralPreamp.txt` (installation, license, third-party notices) and the font license file.
-
-**Windows**
-1. Extract the `.vst3` file.
-2. Copy it into your VST3 folder (usually `C:\Program Files\Common Files\VST3`).
-3. Rescan plugins in your DAW.
-
-**macOS** (Apple Silicon and Intel, macOS 13+, untested)
-1. Extract `NeuralPreamp.vst3`.
-2. Copy it into `/Library/Audio/Plug-Ins/VST3/`.
-3. Rescan plugins in your DAW.
-
-The macOS plugin is not code-signed or notarized, so Gatekeeper may block it. If it does, remove the quarantine flag: `xattr -dr com.apple.quarantine /Library/Audio/Plug-Ins/VST3/NeuralPreamp.vst3`
+Download the latest `.zip` for your system from the **[Releases](../../releases)** page.
 
 ## About this repository (source code notice)
 

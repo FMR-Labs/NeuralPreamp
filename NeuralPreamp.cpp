@@ -318,11 +318,11 @@ void NeuralPreamp::ProcessBlock(sample** inputs, sample** outputs, int nFrames)
 
 void NeuralPreamp::ProcessEngine(sample** inputs, sample** outputs, int nFrames)
 {
-  const float volume = GetParam(kVolume)->Value();
+  const float volume = static_cast<float>(GetParam(kVolume)->Value());
 
-  const float bass = GetParam(kBass)->Value();
-  const float middle = GetParam(kMiddle)->Value();
-  const float treble = GetParam(kTreble)->Value();
+  const float bass = static_cast<float>(GetParam(kBass)->Value());
+  const float middle = static_cast<float>(GetParam(kMiddle)->Value());
+  const float treble = static_cast<float>(GetParam(kTreble)->Value());
 
   // 0 to 1.0
   const float master = PotCurve_0_23[(unsigned short int)(GetParam(kMaster)->Value())];
@@ -354,7 +354,7 @@ void NeuralPreamp::ProcessEngine(sample** inputs, sample** outputs, int nFrames)
 
 	  for (int c = 0; c < nChans; c++)
 	  {
-		  input = currentPreGain * inputs[c][s];
+		  input = currentPreGain * static_cast<float>(inputs[c][s]);
 		  inputPeak = std::max(inputPeak, std::fabs(input));
 
 		  output = currentMaster * mAmp->Process(c, (float)std::clamp(input, -4.5f, 4.5f), currentVolume);
@@ -370,15 +370,6 @@ void NeuralPreamp::ProcessEngine(sample** inputs, sample** outputs, int nFrames)
 		  std::memory_order_relaxed))
   {
   }
-/*
-  current = mOutputPeak.load(std::memory_order_relaxed);
-  while (outputPeak > current &&
-	  !mOutputPeak.compare_exchange_weak(
-		  current, outputPeak,
-		  std::memory_order_relaxed))
-  {
-  }
-*/ 
   // Peak rectangle (indépendant)
   current = mOutputPeakColor.load(std::memory_order_relaxed);
   while (outputPeak > current &&

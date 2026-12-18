@@ -1,5 +1,5 @@
 cmake_minimum_required(VERSION 3.14)
-project(NeuralPreamp VERSION 1.0.0)
+project(NeuralPreamp VERSION 1.0.1)
 
 # C++20
 set(CMAKE_CXX_STANDARD 20)
@@ -25,7 +25,7 @@ find_package(iPlug2 REQUIRED)
 # To include AUv3: FORMATS ALL_AUV3
 # To select specific formats: FORMATS APP VST3 AU
 iplug_add_plugin(${PROJECT_NAME}
-  FORMATS VST3 CLAP
+  FORMATS VST3 CLAP AU
   SOURCES
     NeuralPreamp.cpp
     NeuralPreamp.h
