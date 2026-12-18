@@ -123,4 +123,6 @@ cmake --build build --config Release
 
 *VST is a trademark of Steinberg Media Technologies GmbH.*
 
+*Audio Unit is a trademark of Apple, Inc.*
+
 > **Note:** FMR Labs is an independent personal project and is not affiliated with FMR Audio.
