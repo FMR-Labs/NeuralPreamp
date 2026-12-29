@@ -10,7 +10,7 @@
 			<key>factoryFunction</key>
 			<string>NeuralPreamp_Factory</string>
 			<key>manufacturer</key>
-			<string>FMR-Labs</string>
+			<string>FMRL</string>
 			<key>name</key>
 			<string>FMR-Labs: NeuralPreamp</string>
 			<key>sandboxSafe</key>
@@ -20,7 +20,7 @@
 			<key>type</key>
 			<string>aufx</string>
 			<key>version</key>
-			<integer>65537</integer>
+			<integer>65538</integer>
 		</dict>
 	</array>
 	<key>AudioUnit Version</key>
@@ -30,7 +30,7 @@
 	<key>CFBundleExecutable</key>
 	<string>NeuralPreamp</string>
 	<key>CFBundleGetInfoString</key>
-	<string>NeuralPreamp v1.0.1 Copyright 2026 FMR Labs</string>
+	<string>NeuralPreamp v1.0.2 Copyright 2026 FMR Labs</string>
 	<key>CFBundleIdentifier</key>
 	<string>com.FMRLabs.audiounit.NeuralPreamp</string>
 	<key>CFBundleInfoDictionaryVersion</key>
@@ -40,11 +40,11 @@
 	<key>CFBundlePackageType</key>
 	<string>BNDL</string>
 	<key>CFBundleShortVersionString</key>
-	<string>1.0.1</string>
+	<string>1.0.2</string>
 	<key>CFBundleSignature</key>
 	<string>NlPr</string>
 	<key>CFBundleVersion</key>
-	<string>1.0.1</string>
+	<string>1.0.2</string>
 	<key>CSResourcesFileMapped</key>
 	<true/>
 	<key>LSMinimumSystemVersion</key>

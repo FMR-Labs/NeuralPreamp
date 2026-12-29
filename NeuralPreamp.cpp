@@ -9,6 +9,15 @@
 #include "IControls.h"
 #include <algorithm>
 
+#ifdef __APPLE__
+  #include "mac_assets.h"
+  #define LOAD_FONT(id, file, data)   pGraphics->LoadFont(id, const_cast<unsigned char*>(data), sizeof(data))
+  #define LOAD_BMP(file, data, n)     pGraphics->LoadBitmap(file, data, sizeof(data), n)
+#else
+  #define LOAD_FONT(id, file, data)   pGraphics->LoadFont(id, file)
+  #define LOAD_BMP(file, data, n)     pGraphics->LoadBitmap(file, n)
+#endif
+
 class ILevelColorControl : public IControl
 {
 public:
@@ -209,11 +218,16 @@ NeuralPreamp::NeuralPreamp(const InstanceInfo& info)
   mLayoutFunc = [&](IGraphics* pGraphics) {
 	  pGraphics->AttachCornerResizer(EUIResizerMode::Scale, false);
 	  pGraphics->AttachPanelBackground(COLOR_GRAY);
-	  pGraphics->LoadFont("Lintsec", LINTSEC_FN);
-	  pGraphics->LoadFont("BlackOpsOne", BLACKOPS_FN);
+	 
+	//  pGraphics->LoadFont("Lintsec", LINTSEC_FN);
+	//  pGraphics->LoadFont("BlackOpsOne", BLACKOPS_FN);
+	  LOAD_FONT("Lintsec", LINTSEC_FN, kLintsec);
+	  LOAD_FONT("BlackOpsOne", BLACKOPS_FN, kBlackOps);
 
-	  const IBitmap bleuKnobBitmap = pGraphics->LoadBitmap(KNOB_FN, 101);
-	  const IBitmap fondBitmap = pGraphics->LoadBitmap(BACKGROUND_FN, 1);
+	//  const IBitmap bleuKnobBitmap = pGraphics->LoadBitmap(KNOB_FN, 101);
+	//  const IBitmap fondBitmap = pGraphics->LoadBitmap(BACKGROUND_FN, 1);
+	  const IBitmap bleuKnobBitmap = LOAD_BMP(KNOB_FN, kKnob, 101);
+	  const IBitmap fondBitmap = LOAD_BMP(BACKGROUND_FN, kBackground, 1);
 
 	  const IRECT bounds = pGraphics->GetBounds();
 	  const IRECT innerBounds = bounds.GetPadded(-10.f);
