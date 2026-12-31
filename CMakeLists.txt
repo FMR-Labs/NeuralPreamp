@@ -1,5 +1,5 @@
 cmake_minimum_required(VERSION 3.14)
-project(NeuralPreamp VERSION 1.0.2)
+project(NeuralPreamp VERSION 1.0.3)
 
 # C++20
 set(CMAKE_CXX_STANDARD 20)

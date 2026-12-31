@@ -1,7 +1,7 @@
 #define PLUG_NAME "Neural Preamp"
 #define PLUG_MFR "FMR-Labs"
-#define PLUG_VERSION_HEX 0x00010010
-#define PLUG_VERSION_STR "1.0.2"
+#define PLUG_VERSION_HEX 0x00010003
+#define PLUG_VERSION_STR "1.0.3"
 #define PLUG_UNIQUE_ID 'NlPr'
 #define PLUG_MFR_ID 'FMRL'
 #define PLUG_URL_STR "https://github.com/FMR-Labs"

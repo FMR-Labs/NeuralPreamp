@@ -191,8 +191,8 @@ END
 //
 
 VS_VERSION_INFO VERSIONINFO
-FILEVERSION 1,0,2,0
-PRODUCTVERSION 1,0,2,0
+FILEVERSION 1,0,3,0
+PRODUCTVERSION 1,0,3,0
  FILEFLAGSMASK 0x3fL
 #ifdef _DEBUG
  FILEFLAGS 0x1L
@@ -207,8 +207,8 @@ BEGIN
     BEGIN
         BLOCK "040004e4"
         BEGIN
-            VALUE "FileVersion", "1.0.2"
-            VALUE "ProductVersion", "1.0.2"
+            VALUE "FileVersion", "1.0.3"
+            VALUE "ProductVersion", "1.0.3"
             VALUE "FileDescription", "Neural Preamp"
             VALUE "InternalName", "Neural Preamp"
             VALUE "ProductName", "Neural Preamp"
